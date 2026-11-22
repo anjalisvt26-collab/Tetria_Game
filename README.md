@@ -48,18 +48,6 @@ Tetria Game is a classic block puzzle game inspired by Tetris. The main objectiv
 
 ---
 
- 📁 Project Structure
-
-```
-Tetria_Game/
-│── index.html
-│── style.css
-│── script.js
-│── README.md
-```
-
----
-
  🚀 How to Run
 
 - Clone the repository  
