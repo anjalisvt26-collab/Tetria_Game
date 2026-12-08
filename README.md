@@ -44,8 +44,7 @@ Tetria Game is a classic block puzzle game inspired by Tetris. The main objectiv
 - Move and rotate the blocks to fit them together.  
 - Complete a full horizontal row to clear it.  
 - Each cleared row increases your score.  
-- Game ends when a new piece cannot be placed.  
-
+- Game ends when a new piece cannot be placed. 
 ---
 
  🚀 How to Run
